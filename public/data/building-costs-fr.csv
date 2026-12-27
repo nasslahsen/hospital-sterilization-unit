@@ -1,0 +1,28 @@
+lot,title,work,unit,quantity,unit_price_mad,amount_mad,cype_reference
+100,Gros œuvre,Dallage sur terre-plein (surface des locaux),m²,1190,156.96,186782,GBD010
+100,Gros œuvre,"dont dallage renforcé (bande des autoclaves, laveurs)",m²,42,,,
+100,Gros œuvre,"Murs extérieurs, baies comprises (hauteur 4,02 m)",m²,627,205.82,129049,GMB010
+200,"Cloisons, faux plafonds","Cloisons intérieures, impostes comprises",m²,962,303.15,291630,FCO020
+200,"Cloisons, faux plafonds","Faux plafond étanche, zones propre et stérile",m²,616,421.11,259404,FLN130
+200,"Cloisons, faux plafonds","Faux plafond démontable, autres zones",m²,574,254.43,146043,FLI010
+300,Revêtements,"Sol PVC médical soudé, zones de production",m²,866,263.58,228260,FSV080
+300,Revêtements,"dont sol antidérapant (lavage, chariots, ATNC, endoscopes)",m²,176,23.74,4178,FSV130--080
+300,Revêtements,Sol des locaux techniques et du personnel,m²,324,263.58,85400,FSV080
+300,Revêtements,Plinthe à gorge,m,710,45.62,32390,FSV160
+400,Menuiseries,"Portes, de 0,9 à 1,6 m de passage",,60,888.56,53314,FKI020
+400,Menuiseries,"Passe-paniers, passe-matériel, passe-déchets, passe-bidons",,4,,,
+400,Menuiseries,Fenêtres et lanterneaux,,10,,,
+500,Électricité,Luminaires étanches 1200 × 600,,196,,,
+500,Électricité,Départs triphasés d’appareils,,10,,,
+600,Plomberie,Lave-mains à commande non manuelle,,8,6787.21,54298,TBL160
+600,Plomberie,Éviers et bac à ultrasons,,4,,,
+600,Plomberie,Siphons de sol inox sous les appareils,,10,,,
+700,Peinture,"Peinture lessivable des murs, baies comprises",m²,2392,40.48,96828,FPL010
+800,Traitement d’air,Débit soufflé total (deux CTA),m³/h,42300,,,
+800,Traitement d’air,Bouches de soufflage,,97,3162.87,306798,TVA220
+800,Traitement d’air,Grilles de reprise,,82,680.05,55764,TVA230
+800,Traitement d’air,Indicateurs de pression (locaux hors pression de référence),,15,,,
+900,Fluides,"Prises d’air médical (séchage, éviers)",,5,,,
+1000,"Courant faible, SSI",Détecteurs automatiques d’incendie,,46,,,
+1000,"Courant faible, SSI",Prises réseau (traçabilité),,28,,,
+1000,"Courant faible, SSI",Lecteurs de badge (portes des sas du personnel),,6,,,

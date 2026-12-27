@@ -1,0 +1,177 @@
+{
+  "_about": "Every picture of the site and the permission to publish it. The build keeps only the team's own files and the photos with publish: true; scripts/check-public.mjs fails otherwise. Add a photo only with proof: a licence that allows it, or written permission (note it in 'proof').",
+  "own": [
+    "img/rooms/",
+    "img/machines/",
+    "img/building.webp",
+    "img/packing.webp",
+    "img/sterile-store.webp",
+    "img/sterilizing.webp",
+    "img/washing.webp",
+    "img/cover.jpg",
+    "logo.svg",
+    "icon.svg",
+    "favicon.png"
+  ],
+  "photos": {
+    "img/real/dechargement-autoclave.webp": {
+      "owner": "Jason W. Edwards (Brooke Army Medical Center)",
+      "source": "https://commons.wikimedia.org/wiki/File:Sterile_processing_-_unloading_autoclave.webp",
+      "original": "https://www.dvidshub.net/image/7679223/sterile-processing-and-distribution",
+      "licence": "Public domain (as stated on the Commons file page; work of the U.S. government)",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; picture compared with the Commons file"
+    },
+    "img/real/lavage-technicien.webp": {
+      "owner": "Clien Lester Guico (U.S. Navy)",
+      "source": "https://commons.wikimedia.org/wiki/File:Sterile_processing_technician_in_washroom.webp",
+      "original": "https://www.dvidshub.net/image/9018631/hospital-corpsman-action-us-naval-hospital-guam",
+      "licence": "Public domain (as stated on the Commons file page; work of the U.S. government)",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; picture compared with the Commons file"
+    },
+    "img/real/sterrad-chargement.webp": {
+      "owner": "Jason W. Edwards (Brooke Army Medical Center)",
+      "source": "https://commons.wikimedia.org/wiki/File:Sterile_Processing_-_STERRAD_sterilizaiton.webp",
+      "original": "https://www.dvidshub.net/image/7935630/sterile-processing-and-distribution",
+      "licence": "Public domain (as stated on the Commons file page; work of the U.S. government)",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; picture compared with the Commons file"
+    },
+    "img/real/inspection-assemblage.webp": {
+      "owner": "Clien Lester Guico (U.S. Navy)",
+      "source": "https://commons.wikimedia.org/wiki/File:Sterile_Processing_-_Inspection_and_Assembly.webp",
+      "original": "https://www.dvidshub.net/image/9014137/hospital-corpsman-action-us-naval-hospital-guam",
+      "licence": "Public domain (as stated on the Commons file page; work of the U.S. government)",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; picture compared with the Commons file"
+    },
+    "img/real/rincage.webp": {
+      "owner": "Tristin English (U.S. Army)",
+      "source": "https://commons.wikimedia.org/wiki/File:Sterile_Processing_-_rinsing.webp",
+      "original": "https://www.dvidshub.net/image/7597136/68d-operating-room-specialist-students-skill-assessment",
+      "licence": "Public domain (as stated on the Commons file page; work of the U.S. government)",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; picture compared with the Commons file"
+    },
+    "img/real/rooflight-commons.webp": {
+      "owner": "Danieljl",
+      "source": "https://commons.wikimedia.org/wiki/File:NLIskylight.jpg",
+      "licence": "CC0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; resized to 1200 px, nothing else changed"
+    },
+    "img/real/desk-commons.webp": {
+      "owner": "Roman Bozhko romanbozhko",
+      "source": "https://commons.wikimedia.org/wiki/File:Clean_minimalist_office_(Unsplash).jpg",
+      "licence": "CC0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; resized to 1200 px, nothing else changed"
+    },
+    "img/real/break-table-commons.webp": {
+      "owner": "Gogerr",
+      "source": "https://commons.wikimedia.org/wiki/File:Staff_Lounge_at_Huron.jpg",
+      "licence": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; resized to 1200 px, nothing else changed"
+    },
+    "img/real/kitchenette-commons.webp": {
+      "owner": "Famartin",
+      "source": "https://commons.wikimedia.org/wiki/File:2015-04-28_19_09_10_Employee_break_room_at_the_National_Weather_Service_Weather_Forecast_Office_in_Elko,_Nevada_(NWS_WFO_LKN).jpg",
+      "licence": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; resized to 1200 px, nothing else changed"
+    },
+    "img/real/cupboard-commons.webp": {
+      "owner": "DaraDaraDara",
+      "source": "https://commons.wikimedia.org/wiki/File:A_personal_cupboard_in_polymer_science_lab.jpg",
+      "licence": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; resized to 1200 px, nothing else changed"
+    },
+    "img/real/lockers-commons.webp": {
+      "owner": "W.carter",
+      "source": "https://commons.wikimedia.org/wiki/File:Locker_room_-_lockers_closed.jpg",
+      "licence": "Public domain (as stated on the Commons file page)",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; resized to 1200 px, nothing else changed"
+    },
+    "img/real/bench-commons.webp": {
+      "owner": "John Hewat of Canberra, Australia",
+      "source": "https://commons.wikimedia.org/wiki/File:Lockers_in_modern_change_room.JPG",
+      "licence": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; resized to 1200 px, nothing else changed"
+    },
+    "img/real/accessible-toilet-commons.webp": {
+      "owner": "Acabashi",
+      "source": "https://commons.wikimedia.org/wiki/File:Charlecote_Park_disabled_toilet_Warwickshire_England.jpg",
+      "licence": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; resized to 1200 px, nothing else changed"
+    },
+    "img/real/washbasin-commons.webp": {
+      "owner": "W.carter",
+      "source": "https://commons.wikimedia.org/wiki/File:Sink_and_taps_in_the_men%27s_locker_room_3_BW.jpg",
+      "licence": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; resized to 1200 px, nothing else changed"
+    },
+    "img/real/shower-commons.webp": {
+      "owner": "Matt @ PEK from Taipei, Taiwan",
+      "source": "https://commons.wikimedia.org/wiki/File:Shower_room_(5169158241).jpg",
+      "licence": "CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Commons file page licence, checked 25 Dec 2026; resized to 1200 px, nothing else changed"
+    },
+    "img/real/operating-room.webp": {
+      "owner": "Marcel Scholte",
+      "source": "https://unsplash.com/photos/LPurJnihmQI",
+      "licence": "Unsplash License (https://unsplash.com/license), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Free photo, Unsplash License shown on its page, checked 26 Dec 2026; resized"
+    },
+    "img/real/surgeon.webp": {
+      "owner": "Artur Tumasjan",
+      "source": "https://unsplash.com/photos/qLzWvcQq-V8",
+      "licence": "Unsplash License (https://unsplash.com/license), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Free photo, Unsplash License shown on its page, checked 26 Dec 2026; resized"
+    },
+    "img/real/used-instruments.webp": {
+      "owner": "Jonathan Borba",
+      "source": "https://unsplash.com/photos/zNmTJzKdark",
+      "licence": "Unsplash License (https://unsplash.com/license), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Free photo, Unsplash License shown on its page, checked 26 Dec 2026; resized"
+    },
+    "img/real/plan-drawing.webp": {
+      "owner": "Sven Mieke",
+      "source": "https://unsplash.com/photos/fteR0e2BzKo",
+      "licence": "Unsplash License (https://unsplash.com/license), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Free photo, Unsplash License shown on its page, checked 26 Dec 2026; resized"
+    },
+    "img/real/plan-review.webp": {
+      "owner": "ThisisEngineering",
+      "source": "https://unsplash.com/photos/xYCBw1uIP_M",
+      "licence": "Unsplash License (https://unsplash.com/license), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Free photo, Unsplash License shown on its page, checked 26 Dec 2026; resized"
+    },
+    "img/real/building-site.webp": {
+      "owner": "Ray Donnelly",
+      "source": "https://unsplash.com/photos/YybYC5zC1Mk",
+      "licence": "Unsplash License (https://unsplash.com/license), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Free photo, Unsplash License shown on its page, checked 26 Dec 2026; resized"
+    },
+    "img/real/steel-pipes.webp": {
+      "owner": "Crystal Kwok",
+      "source": "https://unsplash.com/photos/xD5SWy7hMbw",
+      "licence": "Unsplash License (https://unsplash.com/license), credited with the author on the credits page",
+      "publish": true,
+      "proof": "Free photo, Unsplash License shown on its page, checked 26 Dec 2026; resized"
+    }
+  }
+}
