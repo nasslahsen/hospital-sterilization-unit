@@ -1,0 +1,28 @@
+lot,title,work,unit,quantity,unit_price_mad,amount_mad,cype_reference
+100,Structure,Ground slab,m²,1190,156.96,186782,GBD010
+100,Structure,"of which reinforced slab (sterilizers, washers)",m²,42,,,
+100,Structure,"Outer walls with openings, 4.02 m high",m²,627,205.82,129049,GMB010
+200,Partitions and ceilings,Inner partitions,m²,962,303.15,291630,FCO020
+200,Partitions and ceilings,"Sealed ceiling, clean and sterile areas",m²,616,421.11,259404,FLN130
+200,Partitions and ceilings,"Removable ceiling, other areas",m²,574,254.43,146043,FLI010
+300,Floors,"Welded medical PVC floor, production areas",m²,866,263.58,228260,FSV080
+300,Floors,"of which non-slip floor (washing, trolleys, prion risk, endoscopes)",m²,176,23.74,4178,FSV130--080
+300,Floors,Floor of technical and staff rooms,m²,324,263.58,85400,FSV080
+300,Floors,Coved skirting,m,710,45.62,32390,FSV160
+400,Doors and windows,"Doors, 0.9 to 1.6 m clear width",,60,888.56,53314,FKI020
+400,Doors and windows,Hatches,,4,,,
+400,Doors and windows,Windows and rooflights,,10,,,
+500,Electricity,"Sealed lights, 1200 × 600",,196,,,
+500,Electricity,Three-phase supplies for machines,,10,,,
+600,Plumbing,Hands-free hand basins,,8,6787.21,54298,TBL160
+600,Plumbing,Sinks and ultrasonic bath,,4,,,
+600,Plumbing,Stainless steel floor drains,,10,,,
+700,Painting,"Washable wall paint, openings included",m²,2392,40.48,96828,FPL010
+800,Air treatment,Total supply air (two units),m³/h,42300,,,
+800,Air treatment,Supply air outlets,,97,3162.87,306798,TVA220
+800,Air treatment,Return air grilles,,82,680.05,55764,TVA230
+800,Air treatment,Room pressure indicators,,15,,,
+900,Medical gases,Medical air outlets,,5,,,
+1000,Low current and fire safety,Fire detectors,,46,,,
+1000,Low current and fire safety,Network sockets for tracking,,28,,,
+1000,Low current and fire safety,Badge readers for staff airlocks,,6,,,

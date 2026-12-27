@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#14284b" />
+  <meta name="description" content="Une unité de stérilisation centrale conçue pour un hôpital de Rabat avec 11 salles d’opération, à parcourir en 3D, en français et en anglais." />
+  <!-- Link preview: the image needs the full public address. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Unité de stérilisation centrale" />
+  <meta property="og:description" content="Une unité de stérilisation centrale conçue pour un hôpital de Rabat avec 11 salles d’opération, à parcourir en 3D, en français et en anglais." />
+  <meta property="og:url" content="https://sterilization-unit.oumayma.workers.dev/" />
+  <meta property="og:image" content="https://sterilization-unit.oumayma.workers.dev/img/cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="icon.svg" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <title>Unité de stérilisation centrale</title>
+</head>
+<body>
+  <nav id="nav"></nav>
+
+  <main>
+    <section id="home" class="screen active"></section>
+    <section id="explore" class="screen">
+      <div id="scene"></div>
+      <div id="toolbar">
+        <div class="group" id="g-view">
+          <button data-view="3d" class="active">3D</button>
+          <button data-view="plan">Plan</button>
+          <button data-view="dimensions">Dimensions</button>
+        </div>
+        <div class="group g-gear">
+          <button id="b-gear">Equipment</button>
+        </div>
+        <div class="group g-3d">
+          <button id="b-tour">Guided tour</button>
+          <button id="b-inside">Go inside</button>
+        </div>
+        <div class="group g-layers">
+          <button id="b-layers" aria-expanded="false">Layers<span class="count"></span></button>
+        </div>
+        <div id="layers" hidden>
+          <section class="g-flow">
+            <h4>Flows</h4>
+            <button data-flow="instruments"><i style="background:#e0483b"></i>Instruments</button>
+            <button data-flow="trolley"><i style="background:#c9622a"></i>Trolleys</button>
+            <button data-flow="staff"><i style="background:#2456b3"></i>Staff</button>
+          </section>
+          <section class="g-3d">
+            <h4>Services</h4>
+            <button id="b-net"><i style="background:linear-gradient(135deg,#e0483b 0 33%,#2f6fe0 33% 66%,#f39c12 66%)"></i>Fluids</button>
+            <button id="b-air"><i style="background:linear-gradient(135deg,#4fa3e0 0 50%,#e07aa5 50%)"></i>Air and building</button>
+          </section>
+          <section class="g-3d">
+            <h4>Display</h4>
+            <button id="b-labels" class="active"><i></i>Labels</button>
+            <button id="b-walls"><i></i>Full walls</button>
+          </section>
+        </div>
+      </div>
+      <div id="cam" class="g-3d">
+        <button id="b-overview" title="Overview" aria-label="Overview"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg></button>
+        <button id="b-above" title="From above" aria-label="From above"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 12h16M12 4v16"/></svg></button>
+      </div>
+      <div id="legend"></div>
+      <aside id="panel" class="closed"></aside>
+      <div id="tour" class="closed"></div>
+      <div id="hint">Touch a room or a machine</div>
+      <div id="loading">Loading the 3D model</div>
+    </section>
+    <section id="sizing" class="screen"></section>
+    <section id="equipment" class="screen"></section>
+    <section id="machine" class="screen"></section>
+    <section id="credits" class="screen"></section>
+    <section id="project" class="screen"></section>
+    <section id="about" class="screen"></section>
+    <section id="design" class="screen"></section>
+    <section id="services" class="screen"></section>
+    <section id="standards" class="screen"></section>
+    <section id="costs" class="screen"></section>
+    <section id="qualification" class="screen"></section>
+    <section id="schedule" class="screen"></section>
+    <section id="assumptions" class="screen"></section>
+  </main>
+
+  <div id="viewer" hidden></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

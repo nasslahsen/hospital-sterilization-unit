@@ -1,0 +1,40 @@
+number,room,area,surface_m2
+1,Used instruments reception,dirty,41.75
+2,Washing room,dirty,112.00
+3,Trolley washing,dirty,40.00
+4,Prion risk room,dirty,10.50
+5,Endoscope disinfection,dirty,13.50
+6,Cleaning store (dirty area),dirty,6.25
+7,Waste room (dirty area),dirty,7.50
+8,Washing products store,dirty,7.50
+9,Washing airlock,dirty,10.00
+10,Packing room,clean,119.00
+11,Endoscope store,clean,12.00
+12,Clean trolleys,clean,20.00
+13,Linen room,clean,9.00
+14,Packing airlock,clean,7.50
+15,"Clean supplies store (outside the area, next to the hatch)",staff,11.25
+16,Cleaning store (clean area),clean,5.00
+17,Waste (clean and sterile areas),staff,5.00
+18,Sterilizer loading,clean,96.00
+19,Sterilizer service zone,technical,38.00
+38,Return airlock for loading trolleys,clean,4.00
+20,Trolley airlock,clean,4.00
+21,Staff airlock (sterile area),sterile,8.00
+22,Unloading and cooling,sterile,121.00
+23,Sterile store,sterile,135.00
+24,Distribution,sterile,54.00
+39,Cleaning store (sterile area),sterile,4.00
+25,Quarantine,sterile,18.00
+26,"Plant room (water, air, steam)",technical,54.00
+27,"Electrical room (switchboard, UPS)",technical,18.00
+28,Staff corridor,staff,56.00
+29,Men’s changing room,staff,20.25
+30,Women’s changing room,staff,24.75
+31,Deliveries and unpacking,staff,18.00
+32,Training room,staff,15.75
+33,Manager’s office,staff,13.95
+34,Emergency exit passage,staff,6.30
+35,Break room,staff,27.00
+36,Administration and archives,staff,10.00
+37,Quality and tracking office,staff,6.25
