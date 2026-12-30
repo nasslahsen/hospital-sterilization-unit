@@ -71,7 +71,7 @@ export default {
   assumptions: {
     title: "Assumptions", heads: ["Assumption", "Value", "To be confirmed by"],
     groups: {
-      Activity: [["Need", "69.5 StU a day", "Pharmacist, operating rooms"], ["Filling of a load", "80%", "Pharmacist"], ["DIN trays per StU", "2", "Pharmacist"], ["Loading of a sterilizer", "8 min per cycle", "Pharmacist"], ["Working time", "7 h a day", "Pharmacist"], ["Washer cycle", "40 min", "Supplier"]],
+      Activity: [["Need", "69.5 StU a day", "Pharmacist, operating rooms"], ["Filling of a load", "80%", "Pharmacist"], ["DIN trays per StU", "2", "Pharmacist"], ["Loading of a sterilizer", "8 min per cycle", "Pharmacist"], ["Working time", "7 h a day", "Pharmacist"], ["Washer cycle", "40 min", "Supplier"], ["Operations", "from 08:00 to 16:00", "Operating rooms"], ["Transport, sorting and pre-washing", "30 min", "Pharmacist"], ["Checking and packing a tray", "30 min", "Pharmacist"]],
       Site: [["City", "Rabat", "Hospital"], ["Hospital steam network", "None", "Hospital"], ["Ceiling height", "3 m", "Architect"]],
       "Air and cooling": [["Fresh air, clean unit", "20% of the supply air", "Air engineers"], ["Exhaust, dirty area", "Supply air + 10%", "Start-up"], ["Efficiency of the chillers", "EER 3", "Air engineers"], ["Heat from staff", "150 W per person", "Air engineers"], ["Fans", "1.25 kW per m³/s", "Air engineers"], ["Cooling", "1,500 h a year", "Air engineers"]],
       "Electricity and water": [["Power factor", "0.95", "Electrical engineers"], ["Lighting and sockets", "15 W/m²", "Electrical engineers"], ["Hot water of a washer", "37 L per cycle", "Supplier"], ["Reverse osmosis unit", "2 h a day", "Supplier"]],
@@ -98,6 +98,17 @@ export default {
     rules: (n) => [`8.5 m² × ${n} + 12.5 m²`, `5.5 m² × ${n} + 6 m² per group of 3`, `10 m² × ${n}`],
     costHeads: ["Installed machine", "Quantity", "Each [M MAD]", "Total [M MAD]"],
     costRows: ["Steam sterilizer, two doors", "Washer-disinfector", "Low-temperature sterilizer"],
+    day: {
+      title: "A full day, load by load",
+      intro: "The calculator above uses the total of the day. This simulation uses the same machines and cycles, but instruments arrive when each operation ends, between 08:00 and 16:00, and wait for a full machine.",
+      cases: ["Normal day", "A sterilizer stops", "A washer stops"], when: "Stops at", stations: "Packing stations staffed", pack: "Checking and packing a tray [min]",
+      time: (h, m) => `${h}:${m}`, washer: (n) => `Washer ${n}`, sterilizer: (n) => `Sterilizer ${n}`, operations: "Operations end",
+      key: ["Load", "Load lost, done again", "Stopped"], load: (kind, a, b, stu) => `${kind}, ${a} to ${b}, ${stu} StU`,
+      figures: ["last instruments sterile", "on average, from the operation to sterile", "for the slowest basket"], usual: (v) => `before ${v} on 9 days in 10`, never: "Not that day",
+      same: "The backup is enough: the day ends at about the same time.", later: (d) => `The day ends ${d} later than without the breakdown.`, unfinished: "No machine is left, so the work waits for the next day.",
+      late: (t, d) => `The last instruments are sterile at ${t}, ${d} after the last operations. The unit needs an evening team.`,
+      note: "Each figure is the middle value of 100 simulated days, in which operations end up to 30 minutes early or late. The drawing shows one of them. Cooling is not included. The packing time comes from <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11175864/\" target=\"_blank\" rel=\"noopener\">one American hospital</a>, and the other times are assumptions to confirm.",
+    },
     mmad: "M MAD", to: "to", main: "main machines", building: "building", whole: "whole project",
   },
 };

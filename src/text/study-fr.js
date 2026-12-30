@@ -72,7 +72,7 @@ export default {
   assumptions: {
     title: "Hypothèses", heads: ["Hypothèse", "Valeur", "Qui valide"],
     groups: {
-      "Activité": [["Besoin", "69,5 USt par jour", "Pharmacien, bloc"], ["Remplissage d’une charge", "80 %", "Pharmacien"], ["Paniers DIN par USt", "2", "Pharmacien"], ["Chargement d’un stérilisateur à la vapeur", "8 min par cycle", "Pharmacien"], ["Temps de production", "7 h par jour", "Pharmacien"], ["Cycle du laveur", "40 min", "Fournisseur"]],
+      "Activité": [["Besoin", "69,5 USt par jour", "Pharmacien, bloc"], ["Remplissage d’une charge", "80 %", "Pharmacien"], ["Paniers DIN par USt", "2", "Pharmacien"], ["Chargement d’un stérilisateur à la vapeur", "8 min par cycle", "Pharmacien"], ["Temps de production", "7 h par jour", "Pharmacien"], ["Cycle du laveur", "40 min", "Fournisseur"], ["Actes opératoires", "de 8 h à 16 h", "Bloc"], ["Transport, tri et prélavage", "30 min", "Pharmacien"], ["Contrôle et conditionnement d’un panier DIN", "30 min", "Pharmacien"]],
       "Site": [["Ville", "Rabat", "Maître d’ouvrage"], ["Réseau de vapeur de l’hôpital", "Absent", "Maître d’ouvrage"], ["Hauteur sous plafond", "3 m", "Architecte"]],
       "Air et froid": [["Air neuf, centrale propre", "20 % du soufflage", "Bureau d’études CVC"], ["Extraction, zone sale", "Soufflage + 10 %", "Mise en service"], ["Rendement des groupes froids", "EER 3", "Bureau d’études CVC"], ["Chaleur du personnel", "150 W par personne", "Bureau d’études CVC"], ["Ventilateurs", "1,25 kW par m³/s", "Bureau d’études CVC"], ["Marche du froid", `1${N}500 h par an`, "Bureau d’études CVC"]],
       "Électricité et eau": [["Facteur de puissance", "0,95", "Bureau d’études électricité"], ["Éclairage et prises", "15 W/m²", "Bureau d’études électricité"], ["Eau chaude du laveur", "37 L par cycle", "Fournisseur"], ["Marche de l’osmoseur", "2 h par jour", "Fournisseur"]],
@@ -99,6 +99,17 @@ export default {
     rules: (n) => [`8,5 m² × ${n} + 12,5 m²`, `5,5 m² × ${n} + 6 m² par groupe de 3`, `10 m² × ${n}`],
     costHeads: ["Appareil installé", "Quantité", "Unité [MDH]", "Total [MDH]"],
     costRows: ["Stérilisateur à la vapeur double porte", "Laveur-désinfecteur", "Stérilisateur basse température"],
+    day: {
+      title: "Une journée complète, charge par charge",
+      intro: "Le calcul ci-dessus part du total de la journée. Cette simulation garde les mêmes appareils et les mêmes cycles, mais les instruments arrivent à la fin de chaque acte, entre 8 h et 16 h, et attendent qu’un appareil soit plein.",
+      cases: ["Journée normale", "Un stérilisateur s’arrête", "Un laveur s’arrête"], when: "Arrêt à", stations: "Postes de conditionnement occupés", pack: "Contrôle et conditionnement d’un panier DIN [min]",
+      time: (h, m) => `${h} h ${m}`, washer: (n) => `Laveur ${n}`, sterilizer: (n) => `Stérilisateur ${n}`, operations: "Fin des actes",
+      key: ["Charge", "Charge perdue, à refaire", "À l’arrêt"], load: (kind, a, b, stu) => `${kind}, de ${a} à ${b}, ${stu} USt`,
+      figures: ["derniers instruments stériles", "en moyenne, de l’acte à l’état stérile", "pour l’USt la plus lente"], usual: (v) => `avant ${v} 9 jours sur 10`, never: "Pas ce jour-là",
+      same: "Le secours suffit : la journée finit à peu près à la même heure.", later: (d) => `La journée finit ${d} plus tard que sans la panne.`, unfinished: "Il ne reste aucun appareil : le travail attend le lendemain.",
+      late: (t, d) => `Les derniers instruments sont stériles à ${t}, ${d} après les derniers actes. Il faut une équipe du soir.`,
+      note: "Chaque valeur est la médiane de 100 journées simulées, où les actes finissent jusqu’à 30 minutes plus tôt ou plus tard. Le dessin en montre une. Le refroidissement n’est pas compté. Le temps de conditionnement vient d’<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11175864/\" target=\"_blank\" rel=\"noopener\">un hôpital américain</a>, et les autres durées sont des hypothèses à confirmer.",
+    },
     mmad: "MDH", to: "à", main: "appareils principaux", building: "bâtiment et second œuvre", whole: "projet complet",
   },
 };

@@ -91,6 +91,33 @@ How many machines it needs depends on the operations. The work is counted in bas
 One machine of each kind is a backup. The study installs three of each and keeps a place for a fourth
 sterilizer. Try your own numbers in the [calculator](https://sterilization-unit.oumayma.workers.dev/?screen=sizing&lang=en).
 
+## A day, load by load
+
+<img src="docs/images/day.webp" width="100%" alt="A simulated day. Orange marks show when operations end, and bars show each load of the washers and sterilizers. One sterilizer stops at 14:00, its load is lost, and the third one takes over">
+
+The table above only uses the total of the day. A simulation checks it hour by hour: instruments arrive when
+each operation ends, wait for a full machine, then go through washing, packing and sterilizing. Here one
+sterilizer stops at 14:00.
+
+| Simulated day | Last instruments sterile |
+|:--|--:|
+| Everything works | 20:40 |
+| One sterilizer stops at 14:00 | 20:34 |
+| One washer stops at 14:00 | 20:41 |
+| Only one sterilizer all day | 22:50 |
+| Six packing stations staffed instead of ten | 00:03 |
+
+- **One backup is enough.** When a machine stops, the day ends at about the same time.
+- **The day is longer than it looks.** The last operations end around 16:00, but the unit works until almost 21:00,
+  so it needs an evening team.
+- **Packing matters more than machines**, if a tray takes 30 minutes. Missing four of the ten packers then costs
+  more time than losing two sterilizers.
+
+Each time is the middle value of 100 simulated days, in which operations end up to 30 minutes early or late. The
+operating hours and the waiting rules are assumptions. The 30 minutes to pack a tray come from
+[one American hospital](https://pmc.ncbi.nlm.nih.gov/articles/PMC11175864/), and with 15 minutes the day ends at
+20:02. Cooling is not included. [Try a breakdown yourself](https://sterilization-unit.oumayma.workers.dev/?screen=sizing&lang=en).
+
 ## Our models next to real photos
 
 <img src="docs/images/real.webp" width="100%" alt="Four 3D models next to photos of hospital staff at work: a steam sterilizer being unloaded, a low-temperature sterilizer being loaded, instruments washed at the sink, and instruments checked before packing">
@@ -160,7 +187,8 @@ show the same thing.
 | Moroccan rules | Law 84-12 on medical devices, and the decrees on fire safety and medical waste |
 | Costs | Prices of public purchases |
 
-Automatic tests check the calculator against the numbers of the study.
+Automatic tests check the calculator against the numbers of the study, and check that the simulated day loses no
+instruments and never overfills a machine.
 
 What is not certain is [listed on the website](https://sterilization-unit.oumayma.workers.dev/?screen=assumptions&lang=en),
 with the person who has to confirm each assumption.
@@ -188,10 +216,11 @@ Then open <http://localhost:5173>. `npm test` runs the tests.
 | `src/furniture.js` | Shapes of the machines and furniture |
 | `src/floor-plan.js` | Floor plan and dimensions |
 | `src/sizing.js`, `src/sizing-model.js` | Calculator page and its equations |
+| `src/day-model.js` | Simulation of a day, load by load |
 | `src/study.js`, `src/equipment.js` | Pages of the study and equipment list |
 | `src/compare.js` | Models compared for each kind of machine |
 | `src/text/` | Texts in English and French |
-| `tests/` | Automatic tests of the calculator |
+| `tests/` | Automatic tests of the calculator and the simulation |
 | `licences.json` | Where each photo comes from, and its licence |
 
 ## Credits

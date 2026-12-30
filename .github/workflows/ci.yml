@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   tests:
-    name: Calculator tests and build
+    name: Calculator and simulation tests, and build
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
