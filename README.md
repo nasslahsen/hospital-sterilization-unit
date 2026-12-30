@@ -19,12 +19,11 @@ Designed for 11 operating rooms, with a 3D visit.
 
 </div>
 
-<!-- WHY: two or three sentences from Oumayma go here. Why this project? -->
-
 <a href="https://sterilization-unit.oumayma.workers.dev/?lang=en"><img src="docs/images/demo.webp" width="100%" alt="The website: the home page, the unit in 3D, the guided tour stopped at the washers, the packing room from inside, the plan with its dimensions, and the calculator"></a>
 
 After an operation, the instruments go to the sterilization unit. They are washed, checked, packed and
-sterilized there before anyone uses them again. We calculated what such a unit needs, then drew it: 39 rooms on one floor of 1,190 m², with 46 kinds of equipment.
+sterilized there before anyone uses them again. We calculated what such a unit needs, then drew it: 39 rooms
+on one floor of 1,190 m², with 46 kinds of equipment.
 
 > [!NOTE]
 > This is a student design study. The unit has not been built, and a hospital would have to confirm the
@@ -49,7 +48,7 @@ in French, and it still works offline after the first visit.
 
 ## From a floor plan to a building
 
-<img src="docs/images/unit.webp" width="100%" alt="The colored floor plan rises into a 3D building without a roof, turns, shows the path of the instruments in red, then folds back into a plan">
+<img src="docs/images/unit.webp" width="100%" alt="The coloured floor plan rises into a 3D building without a roof, turns, shows the path of the instruments in red, then folds back into a plan">
 
 The floor plan and the 3D model come from the same data file. If we move a wall in the file, it moves in the
 model and in the drawings. Red is dirty, blue is clean and green is sterile. The red line is the path of the
@@ -103,7 +102,7 @@ photos.
 
 ## The equipment
 
-<img src="docs/images/equipment.webp" width="100%" alt="The 46 kinds of equipment on colored tiles: sterilizers, washers, packing stations, trolleys, shelves, sinks, lockers and more">
+<img src="docs/images/equipment.webp" width="100%" alt="The 46 kinds of equipment on coloured tiles: sterilizers, washers, packing stations, trolleys, shelves, sinks, lockers and more">
 
 All 46 kinds of equipment have their own 3D model, with their size, what they need and the standard they
 follow. For the main ones, you can compare real models on the market.
@@ -125,8 +124,8 @@ website lets you [switch each one on](https://sterilization-unit.oumayma.workers
 | Main machines | 7.9 |
 | Together | 24 to 28 |
 
-We estimated these costs from public purchases and did not ask for quotes. They leave out the trolley washers, the water
-treatment, the endoscopy equipment and the furniture.
+We estimated these costs from public purchases and did not ask for quotes. They leave out the trolley
+washers, the water treatment, the endoscopy equipment and the furniture.
 
 ## How it works
 
@@ -148,8 +147,9 @@ show the same thing.
 | Languages | JavaScript, HTML, CSS |
 | 3D model | Three.js, drawn from the floor plan data |
 | Room pictures | Blender |
-| Website | Vite, hosted on Cloudflare, works offline |
 | Data | JSON and CSV files: walls, rooms, equipment, costs |
+| Website | Vite, hosted on Cloudflare, works offline |
+| Tests | Node.js, GitHub Actions |
 
 ## Is it correct?
 
@@ -159,6 +159,8 @@ show the same thing.
 | Machines | EN 285 and EN ISO 17665 for steam, EN ISO 15883 for washing, and the makers' data sheets |
 | Moroccan rules | Law 84-12 on medical devices, and the decrees on fire safety and medical waste |
 | Costs | Prices of public purchases |
+
+Automatic tests check the calculator against the numbers of the study.
 
 What is not certain is [listed on the website](https://sterilization-unit.oumayma.workers.dev/?screen=assumptions&lang=en),
 with the person who has to confirm each assumption.
@@ -174,7 +176,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5173.
+Then open <http://localhost:5173>. `npm test` runs the tests.
 
 ## Project structure
 
@@ -185,10 +187,11 @@ Then open http://localhost:5173.
 | `src/explore.js` | 3D model, guided tour and information panel |
 | `src/furniture.js` | Shapes of the machines and furniture |
 | `src/floor-plan.js` | Floor plan and dimensions |
-| `src/sizing.js` | Calculator |
+| `src/sizing.js`, `src/sizing-model.js` | Calculator page and its equations |
 | `src/study.js`, `src/equipment.js` | Pages of the study and equipment list |
 | `src/compare.js` | Models compared for each kind of machine |
 | `src/text/` | Texts in English and French |
+| `tests/` | Automatic tests of the calculator |
 | `licences.json` | Where each photo comes from, and its licence |
 
 ## Credits
@@ -200,5 +203,5 @@ Made by **Oumayma Nasslahsen** and **Frédy-Guélor Mve Oyono**, biomedical engi
 Equipment names belong to their manufacturers. They are reference models, chosen from public documents, and
 the pictures of the machines are simplified 3D models made for this project. The photos in `public/img/real/`
 are free to reuse, and each one keeps its author and licence in [`licences.json`](licences.json).
-The four photos next to the 3D models were taken by Jason W. Edwards (two of them) and Clien Lester Guico (two of them) for
-the U.S. military, and are in the public domain.
+Jason W. Edwards and Clien Lester Guico took the four photos next to the 3D models, two each, for the U.S.
+military. They are in the public domain.

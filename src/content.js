@@ -6,7 +6,7 @@ export const PROJECT = {
   team: [
     { name: "Oumayma Nasslahsen", role: "Biomedical engineering student" },
     { name: "Frédy-Guélor Mve Oyono", role: "Biomedical engineering student" },
-    { name: "Younes El Ouahabi", role: "Supervisor" },
+    { name: "Pr. Younes El Ouahabi", role: "Supervisor" },
   ],
   school: "École Supérieure Mohammed VI d’Ingénieurs en Sciences de la Santé, Rabat",
 };

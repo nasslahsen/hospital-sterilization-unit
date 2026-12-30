@@ -8,7 +8,7 @@ export default {
   team: [
     { name: "Oumayma Nasslahsen", role: "Élève ingénieur en génie biomédical" },
     { name: "Frédy-Guélor Mve Oyono", role: "Élève ingénieur en génie biomédical" },
-    { name: "Younes El Ouahabi", role: "Encadrant" },
+    { name: "Pr. Younes El Ouahabi", role: "Encadrant" },
   ],
   about: { title: "À propos du projet", problem: "Le problème", problemText: "Un hôpital neuf à Rabat a besoin d’un service central qui rend stérile, après chaque usage, chaque dispositif médical réutilisable, sans jamais croiser le sale et le propre.", results: "Principaux résultats", figures: [["1 190 m²", "39 locaux, en L"], ["69,5 USt", "à stériliser chaque jour"], ["3 + 1", "stérilisateurs à la vapeur, dont un de secours, et une place gardée pour un quatrième"], ["3", "laveurs-désinfecteurs traversants"], ["24 à 28 MDH", "coût estimé"], ["20 mois", "des études à l’ouverture"]], pictures: "Dans l’unité", tools: "Outils", toolList: [["Blender", "maquette 3D de l’unité et rendus des locaux"], ["DXF, ouvrable dans AutoCAD", "plan sur un cadre A0 au 1/100, et maquette 3D"], ["Générateur de prix CYPE pour le Maroc", "coût des travaux du bâtiment"], ["Python", "plans, vue 3D et figures du rapport"], ["three.js et Vite", "ce site"]], lead: ["Une unité de stérilisation centrale conçue pour un hôpital de Rabat de 11 salles d’opération.", "Parcourez ses locaux, ses appareils et ses réseaux en 3D, dimensionnez ses équipements et lisez le dossier, en français et en anglais."], explore: "Explorer l’unité", study: "Lire le dossier", team: "Équipe", supervisor: "Encadrant", contextText: "Projet d’architecture hospitalière, élèves ingénieurs en génie biomédical, École Supérieure Mohammed VI d’Ingénieurs en Sciences de la Santé, Rabat." },
   project: {

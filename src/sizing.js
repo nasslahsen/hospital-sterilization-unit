@@ -1,6 +1,7 @@
 // Sizing calculator: activity -> machines -> rooms -> cost, with the equations of the study.
 import { $, html, num, table, figures, ROOM, area } from "./shared.js";
 import { T } from "./text.js";
+import { sizeUnit } from "./sizing-model.js";
 
 const Z = T.pages.sizing;
 
@@ -13,7 +14,6 @@ const INPUTS = [
   ["wash", 30, 60, 5, 40],
   ["hours", 5, 10, 0.5, 7],
 ].map(([k, ...r], i) => [k, Z.inputs[i], ...r]);
-const OTHER_STU = 9.5; // robotic surgery 4, intensive care 2, angiography 1.5, bone marrow transplants 1, others 1
 const PLACES = { sterilizers: 4, washers: 3 }; // places on the floor plan, the reserved one included
 // Prices in M MAD: Rodez hospital paid €224,342 for two sterilizers (€1 = 11 MAD), a washer costs 78% of a
 // sterilizer, and a STERRAD 100NX costs $135,000 ($1 = 10 MAD).
@@ -45,9 +45,7 @@ $("#sizing").append(html(`<div class="s-page"><header class="p-hero" style="back
 function update() {
   const v = Object.fromEntries(INPUTS.map(([k]) => [k, +$("#p-" + k).value]));
   INPUTS.forEach(([k, , , , step]) => ($("#v-" + k).textContent = num(v[k], (String(step).split(".")[1] || "").length)));
-  const theatres = 10 * v.ops * v.stu, need = theatres + OTHER_STU;
-  const steamCycles = Math.ceil(need / (8 * v.fill)), washCycles = Math.ceil((2 * need) / (18 * v.fill));
-  const sterilizers = Math.ceil((steamCycles * v.steam) / 60 / v.hours) + 1, washers = Math.ceil((washCycles * v.wash) / 60 / v.hours) + 1;
+  const { theatres, need, steamCycles, washCycles, sterilizers, washers } = sizeUnit(v);
   $("#r-need").textContent = `${num(need, 1)} ${Z.stu}`;
   $("#r-st").textContent = sterilizers; $("#r-wd").textContent = washers;
   $("#t-st").textContent = Z.cycles(steamCycles, num((steamCycles * v.steam) / 60, 1));

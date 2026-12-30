@@ -8,7 +8,7 @@ export default {
   team: [
     { name: "Oumayma Nasslahsen", role: "Biomedical engineering student" },
     { name: "Frédy-Guélor Mve Oyono", role: "Biomedical engineering student" },
-    { name: "Younes El Ouahabi", role: "Supervisor" },
+    { name: "Pr. Younes El Ouahabi", role: "Supervisor" },
   ],
   about: { title: "About the project", problem: "The problem", problemText: "A new hospital in Rabat needs one central service that makes every reusable medical device sterile again after each use, with the dirty and the clean never crossing.", results: "Main results", figures: [["1,190 m²", "39 rooms, in an L shape"], ["69.5 StU", "to sterilize each day"], ["3 + 1", "steam sterilizers, one as backup, and a place kept for a fourth"], ["3", "pass-through washer-disinfectors"], ["24 to 28 M MAD", "estimated cost"], ["20 months", "from design to opening"]], pictures: "Inside the unit", tools: "Tools", toolList: [["Blender", "3D model of the unit and renders of the rooms"], ["DXF, readable in AutoCAD", "plan on an A0 sheet at 1:100, and a 3D model"], ["CYPE price generator for Morocco", "cost of the building works"], ["Python", "plans, 3D view and figures of the report"], ["three.js and Vite", "this website"]], lead: ["A central sterilization unit designed for a hospital in Rabat with 11 operating rooms.", "Walk through its rooms, machines and networks in 3D, size its equipment and read the study, in English and French."], explore: "Explore the unit", study: "Read the study", team: "Team", supervisor: "Supervisor", contextText: "Hospital architecture project, biomedical engineering, École Supérieure Mohammed VI d’Ingénieurs en Sciences de la Santé, Rabat." },
   project: {
